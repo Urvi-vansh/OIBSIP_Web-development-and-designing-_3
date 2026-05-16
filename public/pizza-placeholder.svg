@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Pizza ingredient">
+  <rect width="160" height="120" fill="#fff3dc"/>
+  <circle cx="80" cy="60" r="42" fill="#f0b84d"/>
+  <circle cx="80" cy="60" r="32" fill="#d9482f"/>
+  <circle cx="61" cy="48" r="6" fill="#f8e7a2"/>
+  <circle cx="92" cy="45" r="6" fill="#f8e7a2"/>
+  <circle cx="76" cy="75" r="6" fill="#f8e7a2"/>
+  <path d="M80 60 L119 105 H41 Z" fill="#f7c75d"/>
+</svg>
